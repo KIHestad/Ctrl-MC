@@ -38,6 +38,7 @@ These are the goals for the system:
 
 The software is developed using Visual Studio Code. The latest prototype is using STM32CubeIDE and C language. The software is open source and available in this GitHub repository.
 * **ioUnit Prototype 2026-12** is the main control unit for the motorcycle, handling input and output channels as well as smart functions.
+* **CanSniffer** is a tool for monitoring and debugging CANBUS communication.
 * **MC Wheel Simulator** is a tool for testing the wheel and speedometer functionality.
 * **MC Wiring Simulator** is a PCB designed as a supportng tool for testing and developing purposes. 
 
