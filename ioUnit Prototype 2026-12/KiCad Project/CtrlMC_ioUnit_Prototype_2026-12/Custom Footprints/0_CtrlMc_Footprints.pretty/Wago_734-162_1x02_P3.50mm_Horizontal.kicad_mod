@@ -1,0 +1,285 @@
+(footprint "Wago_734-162_1x02_P3.50mm_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Molex 734 Male header (for PCBs); Angled solder pin 1 x 1 mm, 734-162 , 2 Pins (http://www.farnell.com/datasheets/2157639.pdf)")
+	(tags "connector Wago  horizontal")
+	(property "Reference" "REF**"
+		(at -2.455 -2.28 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "972a56b4-63eb-426a-a1c0-38dc706abb9e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "734-162"
+		(at 1.9 10.5 180)
+		(layer "F.Fab")
+		(uuid "f2106853-fcef-430a-bed2-bc7376785824")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://jlcpcb.com/partdetail/WAGO-734162/C3579363"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66f1baa8-d0ca-43f7-ba74-3a2f8f870c35")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "THT male header; angled; Pin spacing 3.5 mm; 2-pole;"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9e5f4f37-5def-430b-acfc-6d3fcdaf940b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "734-162"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1ff0b45d-8de4-45b9-bed7-0d0d0f54596d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Customer Note" "WAGO THT angled connector: position by PCB holes (centroid in pos file = pin 1). Plug opening must face the nearest board edge (outward)."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26b914a8-0bac-4df7-97d4-bc3105d1813f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Wago"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "850bffcd-3674-4deb-ab7e-039fb0d573cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB Part #" "C3579363"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b676190f-41a8-4e67-8196-403c59a4c2f0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part #" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0443c485-4c07-4688-81e9-02d36b8fc611")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Connector*:*_1x??_*")
+	(sheetname "/")
+	(sheetfile "CtrlMC_ioUnit_Prototype_2026-12.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.21 -1.41)
+		(end -1.26 -1.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a9901476-e39f-4cdb-bfdf-a61cbdd66f89")
+	)
+	(fp_line
+		(start -3.21 1)
+		(end -3.21 -1.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ffa57489-e76d-42b4-b5c9-715494cf39b9")
+	)
+	(fp_line
+		(start -2.91 -1.11)
+		(end -2.91 9.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b9700b85-4343-452d-85ea-4b415a72d6cb")
+	)
+	(fp_line
+		(start -2.91 9.41)
+		(end 6.71 9.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a0e1fa00-05d2-4714-ac72-26914952aa7d")
+	)
+	(fp_line
+		(start -1.26 -1.11)
+		(end -2.91 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "29044f90-9021-4c7e-80ab-403fa85d9b06")
+	)
+	(fp_line
+		(start 1.26 -1.11)
+		(end 2.24 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ada029b7-c12e-405d-9aa8-35b5a7244c61")
+	)
+	(fp_line
+		(start 6.71 -1.11)
+		(end 4.76 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "241b7ffc-be78-4b4b-860e-57e82f6ffbdf")
+	)
+	(fp_line
+		(start 6.71 9.41)
+		(end 6.71 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "479ac2f3-111b-444b-a88e-2a4e694bcbcc")
+	)
+	(fp_rect
+		(start -3.3 -1.5)
+		(end 7.1 9.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "08391573-c696-4103-8048-66d4698de127")
+	)
+	(fp_line
+		(start -0.5 -1)
+		(end 0 -0.292893)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a6a387ec-cd8e-4f2c-861c-b5feaf6a5269")
+	)
+	(fp_line
+		(start 0 -0.292893)
+		(end 0.5 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0811151c-2b3c-42c2-8950-a954213edeb9")
+	)
+	(fp_rect
+		(start -2.8 -1)
+		(end 6.6 9.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "66bf016d-1872-426b-a51f-37092a116e4c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.9 8.6 180)
+		(layer "F.Fab")
+		(uuid "f41abd77-9056-4cb0-873f-30a87362e0a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2 2.6)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.125)
+		(uuid "d6bc6624-7879-45fa-9224-feaa371f2915")
+	)
+	(pad "2" thru_hole oval
+		(at 3.5 0)
+		(size 2 2.6)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1dc8d948-dd76-4073-854e-adcb0edf0d77")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D Models/734-162.stp"
+		(offset
+			(xyz 6.65 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)

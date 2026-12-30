@@ -1,0 +1,340 @@
+(footprint "J5_WAGO_12Vin_231438001000"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "231-438/001-000-1")
+	(tags "Connector")
+	(property "Reference" "REF**"
+		(at -3.005 -4.22 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b98b5cca-263c-4fd5-8a2e-f513028e3226")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "231-438/001-000"
+		(at 17.5 4 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e7d32006-4807-42b4-8119-26df122e937a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://jlcpcb.com/partdetail/WAGO-231_438_001000/C3583220"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "755abcae-e2c5-4ffd-9dc4-1999cb5577dd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "THT male header; 1.0 x 1.0 mm solder pin; angled; Pin spacing 5 mm; 8-pole"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54c2cfc1-96fb-4f82-adeb-884e505f0b5a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Manufacturer" "Wago"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4547dd24-c618-4eaa-a003-598a80657532")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "231-438/001-000"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27be829b-74f2-4436-8ceb-a32be0939706")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Customer Note" "WAGO THT angled connector: position by PCB holes (centroid in pos file = pin 1). Plug opening must face the nearest board edge (outward)."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0094d0a8-39aa-4ce9-b043-d3729de9a80f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB Part #" "C3583220"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a5a546c-e28b-4587-bb0f-966614f522f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part #" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ec03932b-4550-4c60-b2a3-99b48b8957c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "CtrlMC_ioUnit_Prototype_2026-12.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.1 -2)
+		(end 39.1 -2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9cb14033-5ae9-4c9b-9fa4-66e477438c00")
+	)
+	(fp_line
+		(start -4.1 10)
+		(end -4.1 -2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8edbfd3a-8185-411a-ac6e-0de89e96530f")
+	)
+	(fp_line
+		(start -3.5 -2.5)
+		(end -3.5 -2.5)
+		(stroke
+			(width 0.6)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0d09180d-5934-43d4-bbe9-70c08de0cd3d")
+	)
+	(fp_line
+		(start 39.1 -2)
+		(end 39.1 10)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7b8e6d69-0453-4a42-ba0b-ea6e740d4b5c")
+	)
+	(fp_line
+		(start 39.1 10)
+		(end -4.1 10)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "84fc1f66-98c9-4d99-9686-02753a97e63c")
+	)
+	(fp_line
+		(start -4.5 -3)
+		(end 39.25 -3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eb50590e-d329-4cc2-bf94-ec5fba06c537")
+	)
+	(fp_line
+		(start -4.5 10.25)
+		(end -4.5 -3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ab60bd6a-79ea-45f3-8b31-b645ab51d941")
+	)
+	(fp_line
+		(start 39.25 -3)
+		(end 39.25 10.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "64ce9d5c-bc67-4098-876e-c1c0a65423f8")
+	)
+	(fp_line
+		(start 39.25 10.25)
+		(end -4.5 10.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "49433c77-cbea-4237-96f9-a129502bc5a3")
+	)
+	(fp_line
+		(start -4.1 -2)
+		(end 39.1 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a0d0b5c2-6eba-4edb-a697-f3e0fcad63ac")
+	)
+	(fp_line
+		(start -4.1 10)
+		(end -4.1 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2af86de2-ae75-4909-8fd3-29b9bce5d798")
+	)
+	(fp_line
+		(start 39.1 -2)
+		(end 39.1 10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "98cb9938-7645-4960-88e5-0557ed8e5cfe")
+	)
+	(fp_line
+		(start 39.1 10)
+		(end -4.1 10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a309e4b0-08b2-4b22-b10f-1c6ab0168a41")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 17.5 4 0)
+		(layer "F.Fab")
+		(uuid "b8e44018-9dce-487a-83eb-c89ce57e69a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0b0f61a9-1bcc-4046-9c90-8ecdf82b622e")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "41193c78-76db-4f3d-90cb-22169144a693")
+	)
+	(pad "3" thru_hole circle
+		(at 10 0)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a8853f30-b643-49ab-a472-2d00e611799d")
+	)
+	(pad "4" thru_hole circle
+		(at 15 0)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3df61851-b654-4758-9c6c-a3d386992ae8")
+	)
+	(pad "5" thru_hole circle
+		(at 20 0)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dfdaec39-a4e0-4403-b349-7e1cc9593dbe")
+	)
+	(pad "6" thru_hole circle
+		(at 25 0)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bed1d5dc-63f8-48e7-b27b-dea863963219")
+	)
+	(pad "7" thru_hole circle
+		(at 30 0)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a71e3e8d-5a85-48f7-a0df-46e49694d61d")
+	)
+	(pad "8" thru_hole circle
+		(at 35 0)
+		(size 2.1 2.1)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fbd6ee10-061e-4f05-b53b-6699ee9bb8a8")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D Models/231-438_001-000.stp"
+		(offset
+			(xyz 39.09999789 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)

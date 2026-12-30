@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "0_CtrlMc_Symbols") (type "KiCad") (uri "${KIPRJMOD}/Custom Symbols/0_CtrlMc_Symbols.kicad_sym") (options "") (descr ""))
+)

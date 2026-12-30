@@ -1,0 +1,396 @@
+(footprint "Q1_MOSFET_REV_POLARITY_DMP6180SK3Q13"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DMP6180SK3Q-13-4")
+	(tags "MOSFET (P-Channel)")
+	(property "Reference" "REF**"
+		(at -1.56 -6.44 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "02fb2f39-24ee-40c6-b5a5-59b4b9330978")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DMP6180SK3Q-13"
+		(at 0 0.11 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c152d36c-2678-4b85-ab37-8e8633e6d558")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://jlcpcb.com/partdetail/DiodesIncorporated-DMP6180SK3Q13/C461099"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4af2221f-b4f7-463f-8151-485451128a74")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "P-CHANNEL ENHANCEMENT MODE MOSFET - 60V"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "405e28bb-5399-4400-80c9-0264036b1b31")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "DMP6180SK3Q-13"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "77aa0ab6-8aa4-4e91-b31a-8044b66b0330")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Diodes Incorporated"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f31f0a8a-92af-4004-a434-4800422f8d45")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "HQ Part #" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b46bc59-4af7-4cfc-aaee-aa55e6b4f1e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Height" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bfd33102-163d-4d6b-8bb4-256e56aa6199")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "KLC_S3.3" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "650c2351-0f5a-4659-9625-9c6fc92327c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "KLC_S4.1" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b38b053d-de5a-4dca-bf0a-65c449256240")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Label" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5450e532-9f52-4e49-9b1d-21e520d5a172")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f605580f-b45e-4c6f-87cf-9807f1711abc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17ead9b7-2865-4ad0-b77f-681052773ad2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB Part #" "C461099"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "158ea01d-ea09-4605-b46d-52dff45e232f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part #" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e6103617-f09c-42d3-91f9-cccd1d101c2f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "CtrlMC_ioUnit_Prototype_2026-12.kicad_sch")
+	(clearance 0.5)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.29 -4.16)
+		(end -3.29 1.94)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ac2daf7c-68d2-4572-b373-4dacd0308458")
+	)
+	(fp_line
+		(start -3.29 1.94)
+		(end 3.29 1.94)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5c578ba9-d5a6-492f-b807-6eb2f3ffb235")
+	)
+	(fp_line
+		(start -2.286 5.9)
+		(end -2.286 5.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e131ed50-109f-4902-8e0e-a2006ff780fd")
+	)
+	(fp_line
+		(start -2.286 6)
+		(end -2.286 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e588431a-3f85-4318-a2f7-70e0071c06a3")
+	)
+	(fp_line
+		(start 3.29 1.94)
+		(end 3.29 -4.16)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2fef451c-aab1-43b7-a655-de9f81a9477d")
+	)
+	(fp_arc
+		(start -2.286 5.9)
+		(mid -2.236 5.95)
+		(end -2.286 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4bfc9d15-0088-49fa-9c6f-0e2d27ff2545")
+	)
+	(fp_arc
+		(start -2.286 6)
+		(mid -2.336 5.95)
+		(end -2.286 5.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5b8d1bd4-cc55-4eaa-b4c8-d06a9e637f3d")
+	)
+	(fp_line
+		(start -3.75 -6.24)
+		(end 3.75 -6.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cb3e81a9-c663-4885-b6cc-a1ed53cda07f")
+	)
+	(fp_line
+		(start -3.75 6.46)
+		(end -3.75 -6.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e4f6d277-7315-4ee0-ba1b-ecc64fb2d262")
+	)
+	(fp_line
+		(start 3.75 -6.24)
+		(end 3.75 6.46)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2b04886b-9fcb-4cac-9d6d-6083e7e68c9b")
+	)
+	(fp_line
+		(start 3.75 6.46)
+		(end -3.75 6.46)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cacb5839-f73d-4701-bddd-77f083986184")
+	)
+	(fp_line
+		(start -3.29 -4.16)
+		(end 3.29 -4.16)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f0ed47ea-d309-4c24-86a1-f1656fdd1b58")
+	)
+	(fp_line
+		(start -3.29 1.94)
+		(end -3.29 -4.16)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4a78e0f9-047e-4d56-b2aa-4f506e3cb1bc")
+	)
+	(fp_line
+		(start 3.29 -4.16)
+		(end 3.29 1.94)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fdb97bc7-c9ad-4859-a1ec-bb7714546603")
+	)
+	(fp_line
+		(start 3.29 1.94)
+		(end -3.29 1.94)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f5715be7-c2bd-4f6a-bd39-715641aef52c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.42 -0.69 270)
+		(layer "F.Fab")
+		(uuid "d19a7b43-b738-43a4-83b8-a9645f0d87f2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.286 4.16)
+		(size 1.06 2.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3dad61f1-4701-4468-a603-5c0c6e19069a")
+	)
+	(pad "2" smd rect
+		(at 0 -2.39)
+		(size 5.632 5.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin -0.6)
+		(uuid "b9e5e942-1467-42ae-9b38-634b56f91a48")
+	)
+	(pad "3" smd rect
+		(at 2.286 4.16)
+		(size 1.06 2.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "68552d35-dab7-4162-8f4c-39a84222d726")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D Models/DMP6180SK3Q-13.stp"
+		(offset
+			(xyz 0 -0.1099999978 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+)

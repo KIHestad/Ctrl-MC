@@ -2,7 +2,7 @@
 
 # Motorcycle Control System
 
-Ctrl MC (pronounced: "Control MC") is a system currently in development for simplifying and modernizing the wiring for motorcycles.
+Ctrl MC (pronounced: "Control MC") is a system currently in development for simplifying and improving motorcycle wiring, and for adding modern features to the motorcycle.
 
 The project is managed by [KI Hestad](https://youtube.com/kihestad).
 For updated information about the project check the authors [YouTube channel](https://youtube.com/kihestad). Feel free to participate with ideas and feedback by joining the projects [Discord Server](https://discord.gg/p5pfdZxfS8)
@@ -13,40 +13,33 @@ Do you want to support this project? It's easy, just [click here to subscribe to
 
 ## Project Description
 
-This project is still in early stages, the idea is to:
+This project has progressed slowly over 5 years. The goal is to offer the first version of a reliable and user-friendly motorcycle control system during 2027. 
 
-* Create a motorcycle control system based on microcontrollers (STM32) and canbus to simplify and improve the wiring harness with possibility to add modern features for 'classic' (=older) motorcycles
-  * The main goal is to make an intuitive and reliable system for wiring up a motorcycles lights and instruments 
-  * The project does not in the first phases aim to replace or modify the motorcycle engine ignition system, but maybe later?
-* Provide software, schematics and instructions free of charge
-* Create a community for motorcycle- and Arduino enthusiasts that want to contribute
-* Make the solution universal and configurable, it should be suitable for as many motorcycle brands and models as possible
+The first version will focus on simplifying and improving the wiring for lights, instruments, and other electrical components on the motorcycle. It will be provided as a DIY solution or as a complete kit ready for installation.
 
-Long term goals, depending on the success of the project:
-* Provide a DIY kit with all parts needed
-* Provide a completely built solution ready to be installed on the bike
+These are the goals for the system:
 
-Some of the benefits the system (hopefully) will give:
-
-* Reliability: Individual solid state relays with inbuilt automatic fuses controls 12V to the bikes electrical components
+* Reliability: All connected wires are protected against overcurrent and short circuits, 12V output channels are fused offer monitoring (current usage and voltage monitoring)
 * Simplify wiring: Single cable per component, separat wiring for input controls on handlebar and output power to components
-* Providing customization: Setting parameters to enable features and how they should work
-* Gives posibility to improve or add new features to the motorcycle (optional): 
-  * Touch buttons instead of traditional handlebar switches
+* Flexible: The system allows setting parameters to enable features and how they should work, multiple units can be connected (CANBUS) and as the project progress new units will be designed and possible to extend the system
+* Features available for the first ioUnit:
+  * Configure modern touch buttons or traditional handlebar switches, configuration enables the system to use any type of input control for the handlebar
+  * Control output channels for lights and other electrical components on the motorcycle
+  * Smart functions, ex: auto turn off indicator lights after a certain period, auto turn of headlights after timeout when engine is turned off, turn off lights when starter motor engaged to optimize battery usage
+  * Monitor the status of input and output channels, including current usage and voltage levels, shuts down output and input channels individually if abnormal conditions are detected, alerts indicated on the unit as flashing red error LED
+  * Support for multiple units connected via CANBUS, allowing expansion of the system with additional modules
+* Future features planned:
+  * User friendly programmer for configuring the system and updating firmware
+  * Display units to replace traditional speedometer, tachometer and warning lights
   * Keyless ignition using bluetooth, RF-ID or "password" using input buttons
-  * OLED display instead of traditional speedometer, tachometer and warning lights
-  * Smart functions, ex: auto turn off indicator lights, not possible to trigger start motor when engine is running
-  * Alarm if bike is moved
-* Use standard components
-* Provide a budget friendly solution as an alternative to expensive commercial products
+  * Advanced unit with additional features as: outside temperature, lean angle detection and acceleration measurement for auto brake warning flasher, auto turn signal cancelling, Alarm system, GPS tracking, and other sensor-based functionalities
 
 ## Development information
 
-The software is developed using Visual Studio Code. The first prototypes where using are using Platform IO, Arduino framework and C++ language. The latest prototype is using STM32CubeIDE and C language. The software is open source and available in this GitHub repository.
-* Prototype 1 was a first attempt having a display unit and a relay unit using serial communication to send data in between
-* Prototype 2 was a standalone display unit for testing use of hall sensor for speedometer and IT sensor for rpm meter made for a Cagiva 750 Elefant.
-* Prototype 3 is a simple canbus communication test using STM32 microcontroller, this is not to be used in further development but just for testing the canbus communication
-* MC Wiring Simulator is a PCB designed as a supportng tool for testing and developing purposes. 
+The software is developed using Visual Studio Code. The latest prototype is using STM32CubeIDE and C language. The software is open source and available in this GitHub repository.
+* **ioUnit Prototype 2026-12** is the main control unit for the motorcycle, handling input and output channels as well as smart functions.
+* **MC Wheel Simulator** is a tool for testing the wheel and speedometer functionality.
+* **MC Wiring Simulator** is a PCB designed as a supportng tool for testing and developing purposes. 
 
 ## Other info
 

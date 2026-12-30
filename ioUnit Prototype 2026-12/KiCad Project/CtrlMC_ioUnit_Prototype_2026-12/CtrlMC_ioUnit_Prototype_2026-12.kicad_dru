@@ -1,0 +1,8 @@
+(version 1)
+(rule "Single thermal spoke accepted"
+  (constraint min_resolved_spokes 1)
+  (condition "A.memberOfFootprint('J1') || A.memberOfFootprint('RS1') || A.memberOfFootprint('C10') || A.memberOfFootprint('C11') || A.memberOfFootprint('C2') || A.memberOfFootprint('R5') || A.memberOfFootprint('RV3') || A.memberOfFootprint('RS19')")
+)
+(rule "THT pads clearance to 12V zone"
+  (constraint clearance (min 0.5mm))
+  (condition "A.Pad_Type == 'Through-hole' && B.Type == 'Zone' && B.NetName == '+12V_in'"))

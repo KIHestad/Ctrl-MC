@@ -1,0 +1,288 @@
+(footprint "SOT-723"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "http://toshiba.semicon-storage.com/info/docget.jsp?did=5879&prodName=RN1104MFV")
+	(tags "sot 723")
+	(property "Reference" "REF**"
+		(at 0.1 -1.6 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "dca5f184-58a0-41a1-9a3e-c55a03e35c1e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CJ3139K"
+		(at 0 1.75 0)
+		(layer "F.Fab")
+		(uuid "35c07553-f417-434b-8dee-a05e2b995bd1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.hqonline.com/product-detail/mosfets-jscj-cj3139k-2500408864"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4cef108d-0c59-4165-b412-d453a43e0dc8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "P-MOSFET transistor, gate/source/drain"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a206b403-8598-453c-9b50-f5eb586c8e08")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "HQ Part #" "DS39700381"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a3c1bd4b-b859-4d9f-8b4b-dfb790297c6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB Part #" "C70022"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "760f11d2-bebb-4302-a23f-ae49072ea24c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "CJ3139K"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5dc3a831-f144-4fe8-9ba1-f278483c8db0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "JSCJ"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "275c0adc-add9-4c80-b653-19288646badd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "CtrlMC_ioUnit_Prototype_2026-12.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0.3 0.86)
+		(end -0.3 0.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2dd2abb6-0d2f-41de-a6d2-866d35e87878")
+	)
+	(fp_line
+		(start 0.5 -0.86)
+		(end -0.7 -0.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dd92d5e2-44d9-4f38-83b4-855d52afad37")
+	)
+	(fp_circle
+		(center -1.15 -0.4)
+		(end -1 -0.4)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "a062b860-f785-4596-854f-464039a10150")
+	)
+	(fp_line
+		(start -0.9 -0.9)
+		(end -0.9 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d6ca10a6-5be1-4d99-88c3-200de6a43dfb")
+	)
+	(fp_line
+		(start -0.9 -0.9)
+		(end 0.9 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e3244a7f-25ad-4f7a-91ac-61b6782b7dae")
+	)
+	(fp_line
+		(start -0.9 0.9)
+		(end -0.9 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0ac728d6-03f5-4395-bef0-5ce5aceeb826")
+	)
+	(fp_line
+		(start 0.9 -0.9)
+		(end 0.9 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9d97d493-ccbe-4eb2-a368-b9434ab5fc36")
+	)
+	(fp_line
+		(start 0.9 0.9)
+		(end -0.9 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "92976df4-9539-4862-ac94-a2cdc37daec3")
+	)
+	(fp_line
+		(start -0.4 -0.3)
+		(end -0.1 -0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8a1619c8-5c22-43a2-9ffa-216111fda519")
+	)
+	(fp_line
+		(start -0.4 0.6)
+		(end -0.4 -0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "09cb162f-970a-4ce9-9be2-05f7e1c2cb42")
+	)
+	(fp_line
+		(start -0.1 -0.6)
+		(end 0.4 -0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ef7c57b9-2456-472b-801f-fe3db9f9fdfa")
+	)
+	(fp_line
+		(start 0.4 -0.6)
+		(end 0.4 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8dffb0bf-8d5e-47af-ba10-b1829a2f39e8")
+	)
+	(fp_line
+		(start 0.4 0.6)
+		(end -0.4 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bbc00117-2755-4550-b85b-549ae7c99c9f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.8 0 90)
+		(layer "F.Fab")
+		(uuid "0ce63968-492c-4172-a625-9cd973197b3e")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.575 -0.4)
+		(size 0.45 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "71c14ad3-a54a-401f-a15a-b23afb2b736a")
+	)
+	(pad "2" smd roundrect
+		(at -0.575 0.4)
+		(size 0.45 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "2840333b-252b-4f70-b71f-fef0c2d5675d")
+	)
+	(pad "3" smd roundrect
+		(at 0.575 0)
+		(size 0.45 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "92dc3394-cab3-4d53-ad11-f0c5869282b3")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D Models/CJ3139K.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 0.42 0.5 0.5)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)
