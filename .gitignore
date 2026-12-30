@@ -3,6 +3,18 @@
 Thumbs.db
 desktop.ini
 
+# KiCad files
+*.kicad_prl
+*.lck
+_autosave-*
+fp-info-cache
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.rpt
+# KiCad large local parts database, not needed by the project
+**/database/project.db
+
 # VS Code / PlatformIO specific
 .vscode/
 .history/
